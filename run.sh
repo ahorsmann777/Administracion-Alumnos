@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+#----------------------------------------#
+# Launcher del entorno virtual           #
+#----------------------------------------#
 set -euo pipefail
 cd "$(dirname "$0")"
 
